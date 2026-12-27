@@ -1,7 +1,7 @@
 /**
- * FINARA DEMO — server.js
+ * FINCINCH DEMO — server.js
  *
- * Express + SQLite demo of Finara. Port 3001 by default so live Finara on 3000 stays up.
+ * Express + SQLite demo of Fincinch. Port 3001 by default so live Fincinch on 3000 stays up.
  * No real Plaid. No production database.
  */
 const express = require('express');
@@ -77,7 +77,7 @@ app.use(express.static(path.join(__dirname, 'public'), {
 }));
 
 app.get('/api/health', (req, res) => {
-  res.json({ ok: true, service: 'finara-demo', notify_launch: true });
+  res.json({ ok: true, service: 'fincinch-demo', notify_launch: true });
 });
 
 function attachOptionalUser(req, _res, next) {
@@ -107,7 +107,7 @@ app.get('*', (req, res) => {
 const PORT = Number(process.env.PORT) || 3001;
 const HOST = process.env.HOST || '0.0.0.0';
 app.listen(PORT, HOST, () => {
-  console.log(`Finara Demo running at http://localhost:${PORT}`);
+  console.log(`Fincinch Demo running at http://localhost:${PORT}`);
   console.log(RETENTION_NOTICE);
   logNotifyConfig();
   startRetentionSweep();

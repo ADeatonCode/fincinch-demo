@@ -1,6 +1,6 @@
 /**
- * FINARA DEMO — optional sample household for one visitor's portfolio.
- * Fake banks and merchants only. Never touches the real Finara database.
+ * FINCINCH DEMO — optional sample household for one visitor's portfolio.
+ * Fake banks and merchants only. Never touches the real Fincinch database.
  */
 const db = require('../database');
 const { syncAccountOpeningBalance, formatDisplayDate } = require('../database');
@@ -38,7 +38,7 @@ function seedSampleHousehold(portfolioId) {
   insAcct.run('asset', 'Chime Checking', 'Chime', '1842', 'Checking', 2847.32, 2847.32, null, null, null, null, 'Just now', opening, pid);
   insAcct.run('asset', 'Ascend FCU Savings', 'Ascend FCU', '9033', 'Savings', 8420.15, 8420.15, null, null, null, null, 'Just now', opening, pid);
   // Credit card: opening 0 so charges put the register in the red (you owe).
-  // Amounts stay Finara convention: positive = credit, negative = debit.
+  // Amounts stay Fincinch convention: positive = credit, negative = debit.
   insAcct.run('liability', 'Harbor Card', 'Demo National', '7712', 'Credit', 0, 0, null, 4000, 18.99, 35, 'Just now', opening, pid);
 
   const acct = (name) => db.prepare(

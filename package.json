@@ -1,9 +1,9 @@
 {
-  "name": "finara-demo",
+  "name": "fincinch-demo",
   "version": "1.0.0",
-  "description": "Finara Demo — portfolio sandbox with fake banks and a fake Plaid-style sync. No real money, no API keys.",
+  "description": "Fincinch Demo — portfolio sandbox with fake banks and a fake Plaid-style sync. No real money, no API keys.",
   "main": "server.js",
-  "author": "Finara",
+  "author": "Fincinch",
   "engines": {
     "node": ">=22"
   },

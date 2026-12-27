@@ -1,5 +1,5 @@
 /**
- * FINARA — services/txnImport.js
+ * FINCINCH — services/txnImport.js
  *
  * Shared CSV / Plaid import helpers: display dates, fingerprints,
  * and matching incoming categories to existing Budget names.

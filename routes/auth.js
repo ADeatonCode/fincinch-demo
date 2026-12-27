@@ -1,5 +1,5 @@
 /**
- * FINARA DEMO — sign in, sign up, status. Visitors always create their own account.
+ * FINCINCH DEMO — sign in, sign up, status. Visitors always create their own account.
  */
 const express = require('express');
 const router = express.Router();

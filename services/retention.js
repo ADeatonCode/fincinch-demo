@@ -1,9 +1,9 @@
 /**
- * FINARA DEMO — 7-day retention.
+ * FINCINCH DEMO — 7-day retention.
  *
  * Rule: a signup and all of that visitor's demo data are deleted 7 days after
  * the account was created (created_at). Runs on server start and every hour.
- * Only touches this demo database (finara-demo.db), never the real Finara folder.
+ * Only touches this demo database (fincinch-demo.db), never the real Fincinch folder.
  *
  * Visitor emails are never stored. Opt-in is a one-time message to Alan.
  */

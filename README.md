@@ -1,20 +1,20 @@
-# Finara Demo
+# Fincinch Demo
 
-A standalone sandbox of Finara you can run locally or host (for example on Render) and link from a portfolio.
+A standalone sandbox of Fincinch you can run locally or host (for example on Render) and link from a portfolio.
 
 This is a **demo of the real product only. Data is kept for 7 days.**
 
 - Sign **up** and Sign **in** stay (username + password). Each visitor creates their own account and only sees their own household.
-- Optional email on sign-up if they want to know when they can buy Finara for their own computer. Email is not required, and it is **not stored** on this server.
-- Add real-looking accounts (your own bank names, balances, transactions) the same way as Finara.
+- Optional email on sign-up if they want to know when they can buy Fincinch for their own computer. Email is not required, and it is **not stored** on this server.
+- Add real-looking accounts (your own bank names, balances, transactions) the same way as Fincinch.
 - Optional sample household (fake banks and merchants) if you want a filled-in demo.
-- Fake **SimpleFIN-style Connect / Sync** — looks like mapping a bank to a Finara tab, never calls SimpleFIN or Plaid, never needs a token.
-- **Node 22+** (built-in SQLite). Default port **3001** so a live Finara app on 3000 can keep running.
+- Fake **SimpleFIN-style Connect / Sync** — looks like mapping a bank to a Fincinch tab, never calls SimpleFIN or Plaid, never needs a token.
+- **Node 22+** (built-in SQLite). Default port **3001** so a live Fincinch app on 3000 can keep running.
 
 ## Run locally
 
 ```bash
-cd FinaraDemo
+cd FincinchDemo
 npm install
 npm run dev
 ```
@@ -26,13 +26,13 @@ Open **http://localhost:3001**
 | `npm run dev` | Watch mode on port 3001 |
 | `npm start` | Same server without watch (good for Render) |
 
-`PORT` defaults to 3001. Do not use 3000 if real Finara is already running there.
+`PORT` defaults to 3001. Do not use 3000 if real Fincinch is already running there.
 
 ## Host on Render + InfinityFree
 
 Same split as Project TODO: Express on Render, static page on Lagoon. InfinityFree cannot run this Node server.
 
-See **`INFINITYFREE.md`** for the click-path (New Web Service → GitHub → `ADeatonCode/finara-demo` → `npm install` / `npm start`) and the zip extract folder `htdocs/projects/finara-demo/`.
+See **`INFINITYFREE.md`** for the click-path (New Web Service → GitHub → `ADeatonCode/fincinch-demo` → `npm install` / `npm start`) and the zip extract folder `htdocs/projects/fincinch-demo/`.
 
 1. Web Service from this repo root (not a `backend/` folder).
 2. Build: `npm install`
@@ -41,7 +41,7 @@ See **`INFINITYFREE.md`** for the click-path (New Web Service → GitHub → `AD
 5. Set `FRONTEND_ORIGIN` to your InfinityFree site origin (no path). Do **not** add SimpleFIN tokens, Plaid secrets, or `MONGO_URI`.
 6. Optional: set `SMTP_*` and `NOTIFY_EMAIL` (see below) if you want opt-in notices mailed to you.
 
-SQLite (`finara-demo.db`) is created on first boot, is gitignored, and is **ephemeral** on Render — demo data resets on deploy. That is OK for a 7-day sandbox.
+SQLite (`fincinch-demo.db`) is created on first boot, is gitignored, and is **ephemeral** on Render — demo data resets on deploy. That is OK for a 7-day sandbox.
 
 ## Per-user data
 
@@ -71,9 +71,9 @@ If you already clicked **Load sample household** before the Harbor Card credit-c
 
 On an account: **Edit → Bank Connection**
 
-This is a **demo of SimpleFIN-style sync** (you connect banks through SimpleFIN; in the full app you pay SimpleFIN ~$15/year, not Finara). The demo never asks for a real SimpleFIN token.
+This is a **demo of SimpleFIN-style sync** (you connect banks through SimpleFIN; in the full app you pay SimpleFIN ~$15/year, not Fincinch). The demo never asks for a real SimpleFIN token.
 
-1. **Connect Bank** opens a fake picker: Chime, Ascend FCU, Demo National — a taste of mapping a bank to a Finara tab. No real login.
+1. **Connect Bank** opens a fake picker: Chime, Ascend FCU, Demo National — a taste of mapping a bank to a Fincinch tab. No real login.
 2. **Sync now** waits briefly, then inserts 3–8 new posted rows from that bank’s canned list. Dates are recent. Credits are positive, debits are negative. Harbor Card syncs purchases (debits that increase what you owe) plus an optional payment toward zero.
 3. Repeat Sync only uses leftover canned ids (no flood).
 4. **Disconnect** drops the fake link and **keeps** existing rows.
@@ -88,17 +88,17 @@ This demo allows **50 transactions per account** (opening-balance rows do not co
 
 Visitor emails are **not** stored, so there is nothing extra for the sweep to keep.
 
-The sweep runs when the server starts and about once an hour. It only touches `finara-demo.db` in this folder — never the real Finara `finara.db`.
+The sweep runs when the server starts and about once an hour. It only touches `fincinch-demo.db` in this folder — never the real Fincinch `fincinch.db`.
 
 ## Launch notify email
 
-Sign-up can take an optional email if the visitor checks **Email me when I can buy Finara for my own computer.** The checkbox starts unchecked. If they type an email but leave the box off, it is ignored.
+Sign-up can take an optional email if the visitor checks **Email me when I can buy Fincinch for my own computer.** The checkbox starts unchecked. If they type an email but leave the box off, it is ignored.
 
 When they opt in with a plausible address, the demo sends **one message to Alan** (`NOTIFY_EMAIL`, default `acdelgato@gmail.com`) with that address, username, and time — then forgets it. Nothing is written to the database or a file.
 
-The app does **not** keep a list of emails and has no admin screen for them. If mail is not configured, or sending fails, the demo account is still created. The visitor sees a note that the notice did not send and they can email Alan themselves if they still want to know when Finara is for sale.
+The app does **not** keep a list of emails and has no admin screen for them. If mail is not configured, or sending fails, the demo account is still created. The visitor sees a note that the notice did not send and they can email Alan themselves if they still want to know when Fincinch is for sale.
 
-Put secrets in `FinaraDemo/.env` (gitignored) or in the host’s env vars. Example for a Gmail app password:
+Put secrets in `FincinchDemo/.env` (gitignored) or in the host’s env vars. Example for a Gmail app password:
 
 ```
 NOTIFY_EMAIL=acdelgato@gmail.com

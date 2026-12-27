@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!--
-  FINARA — public/index.html
+  FINCINCH — public/index.html
 
   What this file is:
   The whole app you see in the browser or desktop window.
@@ -18,7 +18,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Finara Demo</title>
+<title>Fincinch Demo</title>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -2036,7 +2036,7 @@
           <rect x="11" y="1" width="3" height="13" rx="1" fill="white"/>
         </svg>
       </div>
-      Finara Demo
+      Fincinch Demo
     </div>
     <p class="auth-notice">This is a demo of the real product only. Data is kept for 7 days. <span class="auth-privacy">We do not keep your email on this demo server. If you opt in, a one-time notice goes to Alan.</span></p>
     <h1 class="auth-title" id="auth-title">Sign in</h1>
@@ -2061,7 +2061,7 @@
       <div class="form-group" id="auth-notify-wrap" hidden>
         <label class="auth-notify-check" for="auth-notify">
           <input type="checkbox" id="auth-notify">
-          Email me when I can buy Finara for my own computer.
+          Email me when I can buy Fincinch for my own computer.
         </label>
       </div>
       <button class="btn-primary auth-submit" type="submit" id="auth-submit-btn">Sign in</button>
@@ -2085,7 +2085,7 @@
       </svg>
     </div>
     <div>
-      <div class="logo-text">Finara Demo</div>
+      <div class="logo-text">Fincinch Demo</div>
       <div class="logo-demo-tag">Demo</div>
     </div>
   </div>
@@ -2171,9 +2171,9 @@
 ═══════════════════════════════════════════════════════════ -->
 <main class="main">
   <div class="demo-app-banner" id="demo-app-banner">
-    <span>This is a demo of the real product only. Data is kept for 7 days. Full Finara can sync via SimpleFIN ($15/year, you pay them).</span>
+    <span>This is a demo of the real product only. Data is kept for 7 days. Full Fincinch can sync via SimpleFIN ($15/year, you pay them).</span>
     <span class="demo-banner-offer" id="demo-banner-offer">
-      <button type="button" class="demo-banner-link" id="demo-banner-notify-toggle" aria-expanded="false" aria-controls="demo-banner-notify-form" onclick="toggleBannerNotify()">Email me when I can buy Finara for my own computer.</button>
+      <button type="button" class="demo-banner-link" id="demo-banner-notify-toggle" aria-expanded="false" aria-controls="demo-banner-notify-form" onclick="toggleBannerNotify()">Email me when I can buy Fincinch for my own computer.</button>
       <form id="demo-banner-notify-form" class="demo-banner-notify-form" hidden onsubmit="submitBannerNotify(event)">
         <input id="demo-banner-email" type="email" inputmode="email" placeholder="you@email.com" autocomplete="email" title="We do not keep your email on this demo server. If you opt in, a one-time notice goes to Alan." required>
         <button type="submit" id="demo-banner-notify-btn">Notify me</button>
@@ -2183,7 +2183,7 @@
     </span>
   </div>
   <div class="demo-notify-banner" id="demo-notify-banner" hidden>
-    Your demo account is ready. We could not send the notice — email Alan at <a href="mailto:acdelgato@gmail.com">acdelgato@gmail.com</a> if you still want to know when Finara is for sale.
+    Your demo account is ready. We could not send the notice — email Alan at <a href="mailto:acdelgato@gmail.com">acdelgato@gmail.com</a> if you still want to know when Fincinch is for sale.
   </div>
 
   <!-- ─────────────────────────────────────────────────────
@@ -3028,7 +3028,7 @@
 
       <div id="acct-plaid-section">
         <div class="form-section-label">Bank Connection</div>
-        <p class="plaid-help">This is a demo of SimpleFIN-style sync. In the full app you connect banks through SimpleFIN (~$15/year, you pay them — not Finara). This demo never asks for a SimpleFIN token.</p>
+        <p class="plaid-help">This is a demo of SimpleFIN-style sync. In the full app you connect banks through SimpleFIN (~$15/year, you pay them — not Fincinch). This demo never asks for a SimpleFIN token.</p>
         <p class="plaid-help" id="acct-plaid-sandbox" hidden>Demo banks: Chime, Ascend FCU, Demo National.</p>
         <p class="plaid-help" id="acct-plaid-keys-msg" hidden></p>
         <p class="plaid-help" id="acct-plaid-save-first" hidden>Save this account first, then connect a bank.</p>
@@ -3208,7 +3208,7 @@
       <button class="modal-close" onclick="closeModal('modal-demo-bank')">×</button>
     </div>
     <div class="modal-body">
-      <p class="plaid-help">Pick a demo bank to map onto this Finara tab — the same idea as choosing a SimpleFIN account in the full app. No real login and no SimpleFIN token.</p>
+      <p class="plaid-help">Pick a demo bank to map onto this Fincinch tab — the same idea as choosing a SimpleFIN account in the full app. No real login and no SimpleFIN token.</p>
       <div class="demo-bank-list" id="demo-bank-list"></div>
     </div>
     <div class="modal-footer">
@@ -3259,10 +3259,10 @@
   let authMode = 'login';
   let authNeedsSetup = false;
   let primaryUserId = null;
-  const SESSION_TOKEN_KEY = 'finara_demo_session';
+  const SESSION_TOKEN_KEY = 'fincinch_demo_session';
 
   function apiBase() {
-    return String(window.FINARA_API || '').replace(/\/+$/, '');
+    return String(window.FINCINCH_API || '').replace(/\/+$/, '');
   }
 
   function apiUrl(path) {
@@ -3659,7 +3659,7 @@
   }
 
   function sampleOfferKey() {
-    return `finara-demo-sample-offered-${currentUser?.id || 'anon'}`;
+    return `fincinch-demo-sample-offered-${currentUser?.id || 'anon'}`;
   }
 
   async function maybeOfferSampleHousehold() {
@@ -3832,7 +3832,7 @@
   let txnTabOrder   = [];
   let txnTabDidDrag = false;
   let txnDateSort   = 'asc';
-  const TXN_DATE_SORT_KEY = 'finara.txnDateSort';
+  const TXN_DATE_SORT_KEY = 'fincinch.txnDateSort';
 
   function loadTxnDateSortPreference() {
     try {
@@ -4360,7 +4360,7 @@
     const el = document.getElementById('bs-print-meta');
     if (!el) return;
     const periodLabel = getAppPeriodTriggerLabel();
-    el.textContent = `Generated ${new Date().toLocaleString()} · Finara Balance Sheet · ${periodLabel}`;
+    el.textContent = `Generated ${new Date().toLocaleString()} · Fincinch Balance Sheet · ${periodLabel}`;
   }
 
   function csvEscape(value) {
@@ -4401,7 +4401,7 @@
     const credit = creditScoreData?.summary;
     const lines = [];
 
-    lines.push(csvRow('Finara Balance Sheet'));
+    lines.push(csvRow('Fincinch Balance Sheet'));
     lines.push(csvRow('Generated', new Date().toLocaleString()));
     lines.push(csvRow('Period', getAppPeriodTriggerLabel()));
     lines.push('');
@@ -4487,7 +4487,7 @@
     updateBalanceSheetPrintMeta();
     const date = new Date().toISOString().slice(0, 10);
     downloadTextFile(
-      `finara-balance-sheet-${date}.csv`,
+      `fincinch-balance-sheet-${date}.csv`,
       buildBalanceSheetCsv(),
       'text/csv;charset=utf-8'
     );
@@ -9221,7 +9221,7 @@
     return `${String(Math.min(23, Math.max(0, hh))).padStart(2, '0')}:${String(Math.min(59, Math.max(0, mm))).padStart(2, '0')}`;
   }
 
-  const CSV_IMPORT_MAP_KEY = 'finara.csvImport.columnMaps';
+  const CSV_IMPORT_MAP_KEY = 'fincinch.csvImport.columnMaps';
   const CSV_IMPORT_NONE = -1;
   const CSV_IMPORT_FIELDS = [
     { key: 'date', label: 'Date' },

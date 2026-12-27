@@ -1,5 +1,5 @@
 /**
- * FINARA — routes/users.js
+ * FINCINCH — routes/users.js
  *
  * What this file does:
  * - API for user accounts (people who can sign in).

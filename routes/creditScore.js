@@ -1,5 +1,5 @@
 /**
- * FINARA — routes/creditScore.js
+ * FINCINCH — routes/creditScore.js
  *
  * What this file does:
  * - API for credit scores (Experian, Equifax, TransUnion).

@@ -1,5 +1,5 @@
 /**
- * FINARA DEMO — one-time launch notify email to Alan.
+ * FINCINCH DEMO — one-time launch notify email to Alan.
  *
  * Visitor emails are not stored. If they opt in with a plausible address,
  * we send a message to NOTIFY_EMAIL and forget it. No waitlist table, no
@@ -80,9 +80,9 @@ async function sendLaunchNotify({ email, username } = {}) {
   await withTimeout(transporter.sendMail({
     from: String(process.env.SMTP_USER).trim(),
     to: notifyRecipient(),
-    subject: 'Finara Demo — someone wants to buy Finara for their own computer',
+    subject: 'Fincinch Demo — someone wants to buy Fincinch for their own computer',
     text: [
-      'Someone opted in on the Finara demo to hear when they can buy Finara for their own computer.',
+      'Someone opted in on the Fincinch demo to hear when they can buy Fincinch for their own computer.',
       '',
       `Visitor email: ${visitor}`,
       `Username: ${name}`,

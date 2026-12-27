@@ -1,5 +1,5 @@
 /**
- * FINARA — auth.js
+ * FINCINCH — auth.js
  *
  * What this file does:
  * - Handles sign-in, sign-out, and passwords.
@@ -12,7 +12,7 @@
 const crypto = require('crypto');
 const db = require('./database');
 
-const SESSION_COOKIE = 'finara_session';
+const SESSION_COOKIE = 'fincinch_session';
 const SESSION_DAYS = 30;
 const SESSION_MS = SESSION_DAYS * 24 * 60 * 60 * 1000;
 

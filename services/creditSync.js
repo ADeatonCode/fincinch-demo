@@ -1,5 +1,5 @@
 /**
- * FINARA DEMO — services/creditSync.js
+ * FINCINCH DEMO — services/creditSync.js
  *
  * Credit bureau auto-sync is disabled in the demo. No API keys, no outbound calls.
  */

@@ -1,5 +1,5 @@
 /**
- * FINARA DEMO — routes/demo.js
+ * FINCINCH DEMO — routes/demo.js
  *
  * What this file does:
  * - Shares the 7-day demo notice and purchase-cap messages with the browser.

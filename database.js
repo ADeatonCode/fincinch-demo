@@ -1,8 +1,8 @@
 /**
- * FINARA — database.js
+ * FINCINCH — database.js
  *
  * What this file does:
- * - Opens and sets up the SQLite database file (finara.db).
+ * - Opens and sets up the SQLite database file (fincinch.db).
  * - Creates tables for accounts, transactions, budgets, users, and more.
  * - Saves demo data on first install (if the database is empty).
  * - Provides helper functions: balance math, transfers, opening balances, etc.
@@ -13,7 +13,7 @@
 const { DatabaseSync } = require('node:sqlite');
 const path = require('path');
 
-const DB_PATH = process.env.FINARA_DB_PATH || path.join(__dirname, 'finara-demo.db');
+const DB_PATH = process.env.FINCINCH_DB_PATH || path.join(__dirname, 'fincinch-demo.db');
 const db = new DatabaseSync(DB_PATH);
 
 // Performance pragmas

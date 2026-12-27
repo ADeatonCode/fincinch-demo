@@ -1,5 +1,5 @@
 /**
- * FINARA DEMO — one-time launch notify from the in-app banner.
+ * FINCINCH DEMO — one-time launch notify from the in-app banner.
  * Visitor email is mailed to Alan and not stored.
  */
 const express = require('express');

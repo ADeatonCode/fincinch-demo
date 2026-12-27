@@ -1,5 +1,5 @@
 /**
- * FINARA DEMO — per-account transaction cap.
+ * FINCINCH DEMO — per-account transaction cap.
  *
  * Opening-balance rows are system rows (same as the register) and do not count.
  * Deleting a user transaction frees a slot.

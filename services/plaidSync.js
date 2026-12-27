@@ -1,5 +1,5 @@
 /**
- * FINARA DEMO — services/plaidSync.js
+ * FINCINCH DEMO — services/plaidSync.js
  *
  * Fake SimpleFIN-style Connect / Sync. Never calls SimpleFIN or Plaid, never needs a token.
  * Scripted merchants from Chime, Ascend FCU, and Demo National.
@@ -369,7 +369,7 @@ async function syncAccount(accountId) {
     throw err;
   }
   if (!row.plaid_account_id) {
-    const err = new Error('Choose which bank account maps to this Finara tab.');
+    const err = new Error('Choose which bank account maps to this Fincinch tab.');
     err.code = 'PLAID_ACCOUNT_REQUIRED';
     err.accounts = parsePendingAccounts(row.pending_accounts);
     throw err;

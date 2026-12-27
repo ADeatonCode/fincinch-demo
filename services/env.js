@@ -1,8 +1,8 @@
 /**
- * FINARA DEMO — services/env.js
+ * FINCINCH DEMO — services/env.js
  *
  * Loads optional .env values from this demo folder only.
- * Never reads the real Finara .env or Plaid secrets from a parent directory.
+ * Never reads the real Fincinch .env or Plaid secrets from a parent directory.
  */
 const fs = require('fs');
 const path = require('path');

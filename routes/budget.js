@@ -1,5 +1,5 @@
 /**
- * FINARA — routes/budget.js
+ * FINCINCH — routes/budget.js
  *
  * What this file does:
  * - API for budget categories (income and expense groups).

@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: finara-demo
+    name: fincinch-demo
     runtime: node
     buildCommand: npm install
     startCommand: npm start

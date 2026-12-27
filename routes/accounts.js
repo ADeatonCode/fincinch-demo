@@ -1,5 +1,5 @@
 /**
- * FINARA — routes/accounts.js
+ * FINCINCH — routes/accounts.js
  *
  * What this file does:
  * - API for asset and liability accounts (what you own and what you owe).

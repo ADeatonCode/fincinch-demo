@@ -1,5 +1,5 @@
 /**
- * FINARA — routes/preferences.js
+ * FINCINCH — routes/preferences.js
  *
  * What this file does:
  * - API for per-user UI preferences (not financial data).

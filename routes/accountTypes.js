@@ -1,5 +1,5 @@
 /**
- * FINARA — routes/accountTypes.js
+ * FINCINCH — routes/accountTypes.js
  *
  * What this file does:
  * - API for account type names (Checking, Credit, Loan, etc.).

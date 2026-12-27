@@ -1,5 +1,5 @@
 /**
- * FINARA — routes/transactions.js
+ * FINCINCH — routes/transactions.js
  *
  * What this file does:
  * - API for transaction rows (money in and money out).
